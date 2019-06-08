@@ -123,3 +123,24 @@
 
     ```
     >NOTE: 关于柯里化，系列文章中有单独讲到[柯里化的应用](https://www.zuimo.me/)
+
+4. **使用css实现一个持续的动画效果**
+
+```css
+div {
+    animation: animdemo .5s linear 0 infinite alternate;
+}
+@keyframes animdemo {
+    from {
+        top: 0;
+        left: 0;
+    }
+    to {
+        top: 100px;
+        left: 100px;
+    }
+}
+```
+用css3实现即可
+
+5. 请阐述写for.of与for.in的区别。
