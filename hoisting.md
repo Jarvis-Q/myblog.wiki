@@ -232,6 +232,6 @@ foo2(20) //'function a(){}'
 
 `函数的声明比变量优先级要高，并且定义过程不会被变量覆盖，除非是赋值`,其实这个赋值指的并不是初始化的值为'10'，而是执行代码阶段，被重写了，导致调用时期值已经改变。
 
-## 参考
+### 参考
 1. [术语解释](https://developer.mozilla.org/zh-CN/docs/Glossary/Hoisting)
 2. [in 操作符](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/in)
